@@ -6,21 +6,20 @@ training a model.
 
 ## Choose what to practice
 
-In `science-mode`, choose a profile for the task. These
-[learning profiles](../../skills/science-mode/profiles/) are instructions for
-your conversation. The reviewer profiles define separate agents.
+In `science-mode`, decide what you want to practice and what you want to
+delegate. Use a [learning profile](../../skills/science-mode/profiles/) or state
+your preference in the request.
 
 ### Learning profiles
 
-| Profile     | Use it when                                                                                 |
-| ----------- | ------------------------------------------------------------------------------------------- |
-| Practice    | You want to attempt a calculation or diagnosis before seeing an answer.                     |
-| Collaborate | You want to make the scientific decisions and delegate implementation. This is the default. |
-| Delegate    | You want the agent to carry out a specific, agreed procedure within a limit.                |
+| Profile     | Use it when                                                                     |
+| ----------- | ------------------------------------------------------------------------------- |
+| Practice    | You want the first attempt at a specific skill.                                 |
+| Collaborate | You want to direct the method and delegate implementation. This is the default. |
+| Delegate    | You want the agent to carry out a bounded task with a settled method.           |
 
-Record the distinction in the
-[learning goals template](../../templates/learning-goals.md) or state it in the
-request.
+You can record your choice in the
+[learning goals template](../../templates/learning-goals.md).
 
 ```text
 Use science-mode with the practice profile. I'm studying whether remembered

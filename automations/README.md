@@ -12,8 +12,8 @@ model usage even if it finds nothing.
 2. Copy the prompt into your scheduler. Replace the capitalized placeholders
    with project-specific values. Limit access to the files or public sources you
    intend to use. Keep participant data and secrets out of prompts.
-3. Test the task once on synthetic inputs. Check that it respects the limit and
-   reports missing evidence.
+3. Test the task once on synthetic inputs. Decide what you expect it to report,
+   then check the output and verify that it stayed within the agreed limits.
 4. Choose a frequency, end date, and usage limit in the host. If your host can't
    enforce the limits you need, run the prompt manually. Enable only the task
    you reviewed.

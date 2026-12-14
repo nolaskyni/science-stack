@@ -1,23 +1,22 @@
 # Science Stack
 
 Science Stack is a collection of Agent Skills for researchers who want to
-delegate implementation and develop their own scientific judgment.
+delegate implementation while developing their scientific judgment.
 
 _You are the architect. The agent is the implementor._
 
-You decide what question to ask, which assumptions you can defend, what evidence
-would change your mind, and what the result means. The agent can write every
-line of code. With the agent gone, you still need to be able to explain a figure
-to a colleague, spot a result that looks wrong, and know what to check next.
+You decide what question to ask, what method fits, and what the result means.
+The agent implements the agreed method and checks its work. You should be able
+to explain what a figure measures, why the method fits, and what would cast
+doubt on your conclusion.
 
 ## Get started
 
-Use a local checkout of Science Stack. For help with missing skills or
-reviewers, see [Verify discovery](docs/guide/setup.md#verify-discovery).
-
-Follow the [setup guide](docs/guide/setup.md) for your agent. Start with
-[`science-mode`](skills/science-mode/SKILL.md) and the question you want to
-answer. You can also use any of the specialist skills directly.
+Use a local checkout of Science Stack and follow the
+[setup guide](docs/guide/setup.md) or give your agent the
+[setup prompt](docs/guide/setup.md#ask-your-agent-to-set-up-science-stack).
+Start with [`science-mode`](skills/science-mode/SKILL.md) and the question you
+want to answer. For a single well-defined task, use the relevant skill directly.
 
 ```text
 Use science-mode to help me plot how a network's memory of a target
@@ -34,39 +33,28 @@ agent implements the method, runs the check, and shows you what happened. When a
 result surprises you, use the discrepancy to work out which assumption or step
 to investigate.
 
-## Choose a measure of drift
-
-Before you choose a measure, the agent might ask you to reason through two
-targets.
-
-> For one target, the remembered direction shifts 10° clockwise on every trial.
-> For the other, it shifts 10° counterclockwise. With equal numbers of trials,
-> what drift would you expect to report, and why?
-
-To measure overall directional bias, average the signed shifts across trials.
-The opposite shifts cancel, giving 0°. To measure the size of systematic drift
-within targets, average the signed shifts for each target first, then average
-the magnitudes of those means. You get 10°.
-
-Both calculations can pass their tests. You decide which question the figure
-needs to answer. The agent can then turn those trials into a test, run the
-analysis, and label the figure so a reader can tell what a value of zero means.
+If two targets have equal numbers of trials and their remembered directions
+shift 10° clockwise and 10° counterclockwise respectively, the overall
+directional bias is 0° and the average magnitude of drift within targets is 10°.
+Decide which quantity answers your question, then ask the agent to check the
+calculation. Work through both measures in the
+[guide](docs/guide/README.md#challenge-the-measure).
 
 ## Available skills
 
-| Skill                                                                      | When to use it                                                    |
-| -------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| [`science-mode`](skills/science-mode/SKILL.md)                             | Coordinate a project across several stages.                       |
-| [`critical-reading`](skills/critical-reading/SKILL.md)                     | Examine the argument in one paper.                                |
-| [`research-synthesis`](skills/research-synthesis/SKILL.md)                 | Compare evidence across studies.                                  |
-| [`claim-source-audit`](skills/claim-source-audit/SKILL.md)                 | Check a draft against its citations.                              |
-| [`experimental-design`](skills/experimental-design/SKILL.md)               | Identify predictions and controls that distinguish explanations.  |
-| [`experimental-task-fidelity`](skills/experimental-task-fidelity/SKILL.md) | Compare a task implementation with a published protocol.          |
-| [`scientific-coding`](skills/scientific-coding/SKILL.md)                   | Implement and verify a scientific method.                         |
-| [`task-trained-networks`](skills/task-trained-networks/SKILL.md)           | Check training, evaluation, and repeatability on cognitive tasks. |
-| [`plotting-conventions`](skills/plotting-conventions/SKILL.md)             | Make research figures and tables readable.                        |
-| [`reproduce-results`](skills/reproduce-results/SKILL.md)                   | Rerun an analysis and locate discrepancies.                       |
-| [`interpret-results`](skills/interpret-results/SKILL.md)                   | Test your explanation against alternatives.                       |
+| Skill                                                                      | When to use it                                                                   |
+| -------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| [`science-mode`](skills/science-mode/SKILL.md)                             | Coordinate work across papers, study design, implementation, and interpretation. |
+| [`critical-reading`](skills/critical-reading/SKILL.md)                     | Check whether a paper's methods, figures, and results support its conclusions.   |
+| [`research-synthesis`](skills/research-synthesis/SKILL.md)                 | Compare evidence across studies.                                                 |
+| [`claim-source-audit`](skills/claim-source-audit/SKILL.md)                 | Check claims in a draft against the cited sources.                               |
+| [`experimental-design`](skills/experimental-design/SKILL.md)               | Identify predictions and controls that distinguish explanations.                 |
+| [`experimental-task-fidelity`](skills/experimental-task-fidelity/SKILL.md) | Compare a task implementation with a published protocol.                         |
+| [`scientific-coding`](skills/scientific-coding/SKILL.md)                   | Implement and verify a scientific method.                                        |
+| [`task-trained-networks`](skills/task-trained-networks/SKILL.md)           | Train, evaluate, or compare networks on cognitive and perceptual tasks.          |
+| [`plotting-conventions`](skills/plotting-conventions/SKILL.md)             | Make research figures and tables readable.                                       |
+| [`reproduce-results`](skills/reproduce-results/SKILL.md)                   | Rerun an analysis and compare a specific result with a reference.                |
+| [`interpret-results`](skills/interpret-results/SKILL.md)                   | Test your explanation against alternatives.                                      |
 
 ## Work through a project
 
@@ -85,19 +73,3 @@ when it needs your reasoning, and how you can check its work.
 
 Run the [local checks](evals/README.md) before spending model usage on a
 behavioral comparison.
-
-## Ideas behind Science Stack
-
-The story of Alice and Bob in [The machines are fine. I'm worried about
-us.][machines] asks what two scientists learned from producing equally good
-papers. Three essays in _The Transmitter_ explore how researchers can [protect
-time for learning][learning], [take responsibility for the methods in generated
-code][methods], and [give agents problems with answers they can check][checks].
-
-[machines]: https://ergosphere.blog/posts/the-machines-are-fine/
-[learning]:
-  https://www.thetransmitter.org/artificial-intelligence/how-when-and-why-to-use-agentic-ai-in-our-neuroscience-labs/
-[methods]:
-  https://www.thetransmitter.org/craft-and-careers/should-neuroscientists-vibe-code/
-[checks]:
-  https://www.thetransmitter.org/neuroscientists-using-ai/how-to-collaborate-with-ai/

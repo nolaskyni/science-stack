@@ -47,9 +47,10 @@ follows the skill or whether a network learns.
 
 ## Evaluate agent behavior selectively
 
-Use [the cases](cases.md) to choose one behavior that matters to a change. Keep
-the grading criteria outside the agent's workspace. A single run can reveal a
-problem. It can't establish a reliable improvement.
+Use [the cases](cases.md) to choose one behavior that matters to a change.
+Define what would count as a pass before you run the case and keep the grading
+criteria outside the agent's workspace. Use repeated runs to assess whether an
+improvement holds.
 
 ### Compare two versions
 

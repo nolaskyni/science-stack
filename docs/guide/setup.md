@@ -5,6 +5,25 @@ Use a local checkout of this repository. A skill directory contains its
 has an older copy of a skill, compare the copies before replacing it. Avoid
 loading the same skill from multiple locations.
 
+## Ask your agent to set up Science Stack
+
+Open your research project in your agent and replace the checkout path in this
+prompt. It requests setup for the current project or session. For personal use
+across projects, specify that scope instead.
+
+```text
+Set up Science Stack for this project using my checkout at <checkout path>.
+Read docs/guide/setup.md in that checkout and follow the instructions for
+this agent to make all the skills and their supporting files available.
+Check for existing copies first and ask before replacing any that differ.
+Skip separate reviewer setup and scheduled tasks. Tell me if the plugin
+loads reviewers alongside the skills.
+
+Tell me where the skills load from and how to invoke science-mode. Verify
+which skills this session can discover. If the host needs a fresh session
+to load them, give me the exact command or steps to check there.
+```
+
 ## Codex
 
 For [Codex skills][codex-skills], copy the skill directories you want from
