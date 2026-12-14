@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install uv
+        run: python3 -m pip install uv
+      - name: Check package and reviewer profiles
+        run: |
+          uv run evals/test_package.py
+          uv run scripts/sync_reviewers.py --check
