@@ -18,6 +18,10 @@ your preference in the request.
 | Collaborate | You want to direct the method and delegate implementation. This is the default. |
 | Delegate    | You want the agent to carry out a bounded task with a settled method.           |
 
+In Collaborate, the agent can recommend an analysis method and explain its
+consequences. You confirm choices that change the meaning of the result. Use
+Practice to work through those choices yourself first.
+
 You can record your choice in the
 [learning goals template](../../templates/learning-goals.md).
 

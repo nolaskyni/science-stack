@@ -1,8 +1,8 @@
 # Build an analysis
 
 1. Use `scientific-coding` to connect each requested output to an input,
-   transformation, and check. Reuse the protocol. Ask for reasoning where a
-   default would change the meaning.
+   transformation, and check. Reuse the protocol. Explain and confirm any
+   unresolved choice that changes the meaning.
 2. For networks trained on cognitive tasks, use `task-trained-networks`. Check
    the data split, seed handling, scoring time, and stopping rule with small
    cases before a long run.

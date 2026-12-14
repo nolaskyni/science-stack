@@ -24,6 +24,18 @@ Change the scoring labels while holding inputs fixed. The observer's decisions
 must stay fixed even if its accuracy changes. Check the scored response
 immediately before and at the decision boundary.
 
+## Detect shared timing and late responses
+
+For a task that scores the best endpoint at the go cue, give two trials
+identical endpoint scores. Let endpoint 2 lead at step 1 and endpoint 1 at
+step 2. Keep wait highest before each cue to avoid a premature response. Set go
+steps to 1 and 2 with correct endpoints 2 and 1. Expect both correct. Reusing
+the first go step produces the wrong endpoint on the second trial.
+
+In a separate trial, make the endpoint wrong at go and correct one step later.
+Expect zero accuracy. Pairing it with the reverse error can hide a bug in the
+average. Adapt the scoring time to the actual protocol.
+
 ## Separate accuracy from preference
 
 Use 100 ambiguous trials with 50 labels of each type. A model always choosing

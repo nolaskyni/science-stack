@@ -38,7 +38,15 @@ For [Codex custom agents][codex-agents], copy the TOML files from
 or `~/.codex/agents/` for personal use. Install these separately from the
 skills. The reviewers inherit session permissions. Their instructions specify
 read-only work. Use a read-only parent session when you need to enforce that
-restriction.
+restriction. For an isolated review, open a separate session in the project.
+
+```sh
+codex --sandbox read-only --ask-for-approval never --disable plugins
+```
+
+The sandbox restricts shell writes. Disable any connected tools that can change
+data, including separately configured MCP servers, before sharing review
+materials. The reviewer profiles alone cannot enforce tool permissions.
 
 Start a fresh session and ask for `$science-mode`. For a separate review,
 explicitly ask Codex to use a named reviewer and specify the files it can read.

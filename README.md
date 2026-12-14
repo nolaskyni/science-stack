@@ -24,9 +24,10 @@ drifts during a delay. I have the target and the change in remembered
 direction for each trial. I haven't decided how to summarize the drift.
 ```
 
-If a scientific choice is open, the agent asks for your reasoning first. It can
-then challenge an assumption, work through a small example with you, or explain
-a method you haven't used. You make the decision.
+You reason first about hypotheses, study design, critical reading, and
+interpretation. For an analysis choice, the agent can recommend a method and
+show what it changes. You confirm decisions that affect what the result means.
+Ask for practice when you want to try a step yourself.
 
 Agree on a check whose answer you can predict independently of the code. The
 agent implements the method, runs the check, and shows you what happened. When a
