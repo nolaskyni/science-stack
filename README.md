@@ -74,3 +74,8 @@ when it needs your reasoning, and how you can check its work.
 
 Run the [local checks](evals/README.md) before spending model usage on a
 behavioral comparison.
+
+## AI usage
+
+AI agents help draft and revise the skills, examples, and documentation in this
+repository. They also write and run checks for the skills and reviewer profiles.
