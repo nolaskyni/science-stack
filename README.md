@@ -8,13 +8,63 @@ The agent implements the agreed method and checks its work. Practice explaining
 what a figure measures, why the method fits, and what would cast doubt on your
 conclusion.
 
-## Get started
+## Install Science Stack
 
-Use a local checkout of Science Stack and follow the
+Install Science Stack as a plugin to get the skills and the three reviewers. Use
+one installation method for each agent, so that each skill loads from one place.
+
+### Claude
+
+To install the plugin in Claude Code, run the following command:
+
+```text
+/plugin install science-stack --marketplace nolaskyni/science-stack
+```
+
+To install it in the Claude desktop app, follow these steps:
+
+1. Open **Customize** and go to the **Plugins** tab.
+2. Click **Add**, then select **Add marketplace**.
+3. Enter `nolaskyni/science-stack`, and install Science Stack from the
+   marketplace.
+
+### Codex and ChatGPT
+
+To install the plugin in Codex, follow these steps:
+
+1. Add the marketplace:
+
+   ```sh
+   codex plugin marketplace add nolaskyni/science-stack
+   ```
+
+2. Install the plugin:
+
+   ```sh
+   codex plugin add science-stack@science-stack
+   ```
+
+After you add the marketplace, the ChatGPT desktop app also lists it in its
+plugin directory.
+
+### Other agents
+
+To install only the skills, run the following command:
+
+```sh
+npx skills add nolaskyni/science-stack
+```
+
+For Cursor, Pi, or a local checkout, follow the
 [setup guide](docs/guide/setup.md) or give your agent the
 [setup prompt](docs/guide/setup.md#ask-your-agent-to-set-up-science-stack).
+
+## Get started
+
 Start with [`science-mode`](skills/science-mode/SKILL.md) and the question you
-want to answer. For a single well-defined task, use the relevant skill directly.
+want to answer. In Claude Code, the plugin provides it as
+`/science-stack:science-mode`. For a single well-defined task, use the relevant
+skill directly.
 
 ```text
 Use science-mode to help me plot how a network's memory of a target
