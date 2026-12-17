@@ -15,18 +15,20 @@ one installation method for each agent, so that each skill loads from one place.
 
 ### Claude
 
-To install the plugin in Claude Code, run the following command:
+To install the plugin in Claude Code, run the following command in a terminal:
 
-```text
-/plugin install science-stack --marketplace nolaskyni/science-stack
+```sh
+claude plugin install science-stack --marketplace nolaskyni/science-stack
 ```
 
-To install it in the Claude desktop app, follow these steps:
+To install the plugin in the Claude desktop app, follow these steps:
 
-1. Open **Customize** and go to the **Plugins** tab.
-2. Click **Add**, then select **Add marketplace**.
-3. Enter `nolaskyni/science-stack`, and install Science Stack from the
-   marketplace.
+1. In **Customize**, click the **Plugins** tab.
+2. Click **Add**.
+3. Select **Add marketplace**.
+4. Select **Add from a repository**.
+5. Enter `nolaskyni/science-stack`.
+6. Install Science Stack from the marketplace.
 
 ### Codex and ChatGPT
 
@@ -62,7 +64,7 @@ For Cursor, Pi, or a local checkout, follow the
 ## Get started
 
 Start with [`science-mode`](skills/science-mode/SKILL.md) and the question you
-want to answer. In Claude Code, the plugin provides it as
+want to answer. If you installed the plugin in Claude Code, invoke it as
 `/science-stack:science-mode`. For a single well-defined task, use the relevant
 skill directly.
 
