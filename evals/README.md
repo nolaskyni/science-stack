@@ -32,9 +32,11 @@ Run the [Agent Skills validator][spec] for each skill. `uvx` runs it without an
 installation.
 
 ```sh
-for directory in skills/*/; do
-  uvx --from skills-ref agentskills validate "$directory" || exit 1
-done
+(
+  for directory in skills/*/; do
+    uvx --from skills-ref agentskills validate "$directory" || exit 1
+  done
+)
 ```
 
 ## Check a training pitfall without training
