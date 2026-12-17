@@ -46,9 +46,9 @@ plugin manifests. `evals/test_package.py` checks that they agree.
 ## Verify changes
 
 Run the local checks in [evals/README.md](evals/README.md) and the formatters
-configured in the repository. Run `skills-ref validate <skill-directory>` for
-skills whose frontmatter changed. If it is unavailable, report that it did not
-run.
+configured in the repository. Run
+`uvx --from skills-ref agentskills validate <skill-directory>` for skills whose
+frontmatter changed. If it is unavailable, report that it did not run.
 
 When you add a skill or a target model changes, compare against a run with no
 skill installed, not only against the previous version. Record the host, model,

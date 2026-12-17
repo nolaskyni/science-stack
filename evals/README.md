@@ -28,11 +28,12 @@ uv run scripts/check_evaluated_models.py
 uv run evals/test_evaluated_models.py
 ```
 
-Run the [Agent Skills validator][spec] for each skill if you have `skills-ref`.
+Run the [Agent Skills validator][spec] for each skill. `uvx` runs it without an
+installation.
 
 ```sh
 for directory in skills/*/; do
-  skills-ref validate "$directory" || exit 1
+  uvx --from skills-ref agentskills validate "$directory" || exit 1
 done
 ```
 
