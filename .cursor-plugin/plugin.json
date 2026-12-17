@@ -3,6 +3,7 @@
   "displayName": "Science Stack",
   "version": "0.1.0",
   "author": {"name": "nolaskyni"},
+  "license": "MIT",
   "description": "Plan research, implement analyses, and check evidence while you direct the scientific decisions.",
   "repository": "https://github.com/nolaskyni/science-stack",
   "keywords": ["science", "research", "neuroscience", "reproducibility"],

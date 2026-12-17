@@ -26,6 +26,7 @@ class TestPackage(unittest.TestCase):
         for host, manifest in manifests.items():
             self.assertEqual(manifest["name"], "science-stack")
             self.assertEqual(manifest["version"], manifests["claude"]["version"])
+            self.assertEqual(manifest["license"], "MIT")
             if host != "claude" or "skills" in manifest:
                 self.assertEqual(manifest["skills"], "./skills/")
         self.assertEqual(manifests["cursor"]["agents"], "./profiles/cursor/")

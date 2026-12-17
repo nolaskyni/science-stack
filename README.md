@@ -77,3 +77,7 @@ behavioral comparison.
 
 AI agents help draft and revise the skills, examples, and documentation in this
 repository. They also write and run checks for the skills and reviewer profiles.
+
+## License
+
+The contents of this repository are available under the [MIT License](LICENSE).
