@@ -14,9 +14,9 @@ description: >-
 
 ## Overview
 
-These rules cover how figures and generated tables look, not what they show.
-Which measures to plot or report is the researcher's decision; follow the
-`scientific-coding` skill for that when it's available.
+Use these rules to format figures and generated tables. The researcher decides
+which measures to plot or report. Use the `scientific-coding` skill to guide
+that decision when it's available.
 
 If another skill for charts also applies, such as `dataviz` in Claude Code,
 follow this skill for research figures and tables.
@@ -28,24 +28,23 @@ Python helper for the numbers in tables.
 
 ## Resolution
 
-Set each figure's size and resolution for the medium where readers see it,
-rather than relying on the plotting library's defaults. Set the size first,
-because the size and the resolution together fix the image's pixels and the size
-of its text. The right values depend on the medium:
+Set each figure's size and resolution for the medium where readers see it. Set
+the size first, because the size and the resolution together fix the image's
+pixels and the size of its text. The right values depend on the medium:
 
-- **Notebooks**: choose the DPI that shows the figure at the size you want, such
-  as 200, and use high pixel-density output, such as Jupyter's retina format. In
-  a notebook, the DPI also sets how large the figure appears, because the
-  notebook shows the image at its size in pixels. Retina output stores twice the
-  pixels in each direction and shows them at the same size, so text stays sharp
-  on high-resolution screens. If the project commits notebook outputs to Git, a
-  higher DPI also makes the repository larger.
+- **Notebooks**: choose a resolution that shows the figure at the size you want,
+  such as 200 dots per inch (DPI), and use high pixel-density output, such as
+  Jupyter's retina format. In a notebook, the DPI also sets how large the figure
+  appears, because the notebook shows the image at its size in pixels. Retina
+  output stores twice the pixels in each direction and shows them at the same
+  size, so text stays sharp on high-resolution screens. If the project commits
+  notebook outputs to Git, a higher DPI also makes the repository larger.
 - **Papers**: follow the journal's figure instructions, and save each figure at
   the width it will print, such as one or two columns. Save plots as vector
   files, such as PDF or EPS. A vector file can still contain images, such as a
   heatmap drawn as an image, so set its resolution too. Common minimums for
   images are 300 DPI for photographs and heatmaps, and 1,000 DPI for line art
-  saved as an image rather than as a vector file.
+  saved as a raster image.
 - **Other media**, such as slides or posters: use the size and resolution of
   that medium, and tell the user which you chose.
 
@@ -83,15 +82,14 @@ table. Format the numbers as follows:
   such as Markdown output in a notebook. Where the output can't render math,
   such as a plain-text table, write a times sign and a superscript, such as
   `2.6 × 10⁻⁷`.
-- Write negative numbers with a minus sign (`−`, U+2212), not a hyphen (`-`).
-  Inside math syntax, write a hyphen, as in `$-2.6 \times 10^{-7}$`, because
-  LaTeX draws it as a minus sign.
+- Write negative numbers with a minus sign (`−`, U+2212). Inside math syntax,
+  write a hyphen, as in `$-2.6 \times 10^{-7}$`, because LaTeX draws it as a
+  minus sign.
 - Use one notation for every value in a column, such as decimals or powers of
   ten, so that readers can compare the rows.
 - Format the values with a helper function that raises an error when a value
-  would print in E notation, rather than checking the output by eye. Whether a
-  value prints in E notation depends on the value, so a column can pass for one
-  run and fail for the next.
+  would print in E notation. A column can pass for one run and fail for the next
+  when the values change.
 
 The [`references/tables.md`](references/tables.md) file gives a Python helper
 and shows how to use it with pandas and with Markdown tables.
