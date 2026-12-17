@@ -1,9 +1,12 @@
 # Set up Science Stack
 
-Use a local checkout of this repository. A skill directory contains its
-`SKILL.md` file and any supporting files. Keep them together. If a host already
-has an older copy of a skill, compare the copies before replacing it. Avoid
-loading the same skill from multiple locations.
+This guide sets up Science Stack from a local checkout. To install it from
+GitHub without a checkout, follow the
+[installation instructions](../../README.md#install-science-stack) in the
+README. A skill directory contains its `SKILL.md` file and any supporting files.
+Keep them together. If a host already has an older copy of a skill, compare the
+copies before replacing it. Avoid loading the same skill from multiple
+locations.
 
 ## Ask your agent to set up Science Stack
 
