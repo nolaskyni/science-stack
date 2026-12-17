@@ -18,6 +18,16 @@ Check whether all reviewer files match the Codex profiles.
 uv run scripts/sync_reviewers.py --check
 ```
 
+Report which target models each skill has been evaluated on. The report lists
+gaps and exits with zero. Add `--strict` to fail on any gap. The
+[target models](target-models.txt) and each skill's `evaluated-models` metadata
+are inputs, and [the tests](test_evaluated_models.py) cover the check.
+
+```sh
+uv run scripts/check_evaluated_models.py
+uv run evals/test_evaluated_models.py
+```
+
 Run the [Agent Skills validator][spec] for each skill if you have `skills-ref`.
 
 ```sh
@@ -63,7 +73,10 @@ improvement holds.
 3. Repeat with the revised version under the same conditions. Grade the first
    response, subsequent actions, and artifacts against the same criteria. Keep
    timeouts and unavailable tools separate from failures.
-4. Record the case, counts, cost, evidence, and unresolved risks. If you need a
+4. When you add a skill or a target model changes, make one of the compared
+   versions a run with no skill installed. Then update `evaluated-models` and
+   `evaluated-on` in the skill's frontmatter, and the target list if needed.
+5. Record the case, counts, cost, evidence, and unresolved risks. If you need a
    comparison across runs, use at least three fresh sessions per version and
    report the variation.
 

@@ -4,6 +4,9 @@ description: >-
   Help a researcher interpret a figure, measurement, model output, or surprising
   result. Use when they ask what a result means, why a pattern appears, or which
   explanations fit. For visual styling alone, use plotting-conventions.
+metadata:
+  evaluated-models: gpt-6.2-sol
+  evaluated-on: '2026-12-13'
 ---
 
 # Interpret results

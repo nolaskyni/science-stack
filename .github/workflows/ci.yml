@@ -20,3 +20,7 @@ jobs:
         run: |
           uv run evals/test_package.py
           uv run scripts/sync_reviewers.py --check
+      - name: Test the evaluated-models check
+        run: uv run evals/test_evaluated_models.py
+      - name: Report skills missing evaluated models
+        run: uv run scripts/check_evaluated_models.py

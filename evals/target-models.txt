@@ -1,0 +1,6 @@
+# Models that skills are evaluated on, one ID per line. A skill counts as
+# evaluated on a model only when a record compared its current text against a
+# run with no skill installed on that model.
+# Check coverage with `uv run scripts/check_evaluated_models.py`.
+claude-opus-5-5
+gpt-6.2-sol
