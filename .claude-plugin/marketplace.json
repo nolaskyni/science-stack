@@ -1,0 +1,12 @@
+{
+  "name": "science-stack",
+  "owner": {"name": "nolaskyni"},
+  "description": "Agent Skills and reviewers for rigorous AI-assisted science.",
+  "plugins": [
+    {
+      "name": "science-stack",
+      "source": "./",
+      "description": "Plan research, implement analyses, and check evidence while you direct the scientific decisions."
+    }
+  ]
+}
