@@ -3,12 +3,10 @@
 Science Stack is a collection of Agent Skills for researchers who want to
 delegate implementation while developing their scientific judgment.
 
-_You are the architect. The agent is the implementor._
-
 You decide what question to ask, what method fits, and what the result means.
-The agent implements the agreed method and checks its work. You should be able
-to explain what a figure measures, why the method fits, and what would cast
-doubt on your conclusion.
+The agent implements the agreed method and checks its work. Practice explaining
+what a figure measures, why the method fits, and what would cast doubt on your
+conclusion.
 
 ## Get started
 

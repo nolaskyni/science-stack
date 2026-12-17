@@ -24,7 +24,8 @@ def main() -> int:
     Returns
     -------
     int
-        Zero on success or one for missing, stale, or extra profiles.
+        Zero on success or one if the check finds missing, stale, or extra
+        profiles.
     """
     parser = ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -82,7 +83,7 @@ def _profile(source: Path, *, permissions: str) -> str:
             f"{str(source)!r}: expected a nonempty one-line `description`, "
             f"got {description!r}"
         )
-    # A single quote inside a single-quoted YAML string is doubled.
+    # YAML escapes a single quote inside a single-quoted string by doubling it.
     quoted_description = "'" + description.replace("'", "''") + "'"
     instructions = fields.get("developer_instructions")
     if not isinstance(instructions, str) or not instructions.strip():

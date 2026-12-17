@@ -7,13 +7,14 @@ loading the same skill from multiple locations.
 
 ## Ask your agent to set up Science Stack
 
-Open your research project in your agent and replace the checkout path in this
-prompt. It requests setup for the current project or session. For personal use
-across projects, specify that scope instead.
+Open your research project in your agent and give it the following prompt.
+Replace `CHECKOUT-PATH` with the absolute path to your checkout. The prompt
+requests setup for the current project or session. For personal use across
+projects, specify that scope in the prompt.
 
 ```text
-Set up Science Stack for this project using my checkout at <checkout path>.
-Read docs/guide/setup.md in that checkout and follow the instructions for
+Set up Science Stack for this project using my checkout at CHECKOUT-PATH.
+Read the docs/guide/setup.md file in that checkout and follow the instructions for
 this agent to make all the skills and their supporting files available.
 Check for existing copies first and ask before replacing any that differ.
 Skip separate reviewer setup and scheduled tasks. Tell me if the plugin
