@@ -103,7 +103,7 @@ calculation. Work through both measures in the
 | [`experimental-task-fidelity`](skills/experimental-task-fidelity/SKILL.md) | Compare a task implementation with a published protocol.                         |
 | [`scientific-coding`](skills/scientific-coding/SKILL.md)                   | Implement and verify a scientific method.                                        |
 | [`task-trained-networks`](skills/task-trained-networks/SKILL.md)           | Train, evaluate, or compare networks on cognitive and perceptual tasks.          |
-| [`plotting-conventions`](skills/plotting-conventions/SKILL.md)             | Make research figures and tables readable.                                       |
+| [`figures-and-tables`](skills/figures-and-tables/SKILL.md)                 | Make research figures and tables readable.                                       |
 | [`reproduce-results`](skills/reproduce-results/SKILL.md)                   | Rerun an analysis and compare a specific result with a reference.                |
 | [`interpret-results`](skills/interpret-results/SKILL.md)                   | Test your explanation against alternatives.                                      |
 

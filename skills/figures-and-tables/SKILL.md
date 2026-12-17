@@ -1,5 +1,5 @@
 ---
-name: plotting-conventions
+name: figures-and-tables
 description: >-
   Write figure and table code whose output readers can scan and compare:
   resolution for each medium, color for circular variables, color scales, and
@@ -10,7 +10,7 @@ description: >-
   dashboards or interactive charts.
 ---
 
-# Plotting conventions
+# Figures and tables
 
 ## Overview
 
