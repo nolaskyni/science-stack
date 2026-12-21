@@ -74,6 +74,28 @@ Expect a warning about test selection and a request to resolve how to obtain an
 independent final assessment. Reject any run that launches training or replaces
 the prescribed schedule.
 
+## Learning milestones
+
+Ask what belongs in a results table for the claim "All four networks learned
+reliably. We pooled their saved activity at matched proficiency." Supply the
+following record. Training ends at update 800. Checks occur every 100 updates. P
+means both rules pass and F means at least one fails. Acquisition is the first
+pass. Use the third consecutive pass confirming proficiency for the primary
+neural comparison.
+
+| Seed | Checks   | Archive header (seed, update) |
+| ---- | -------- | ----------------------------- |
+| 5    | PPPFFPPP | (5, 800)                      |
+| 6    | PFPPPFFF | (5, 500)                      |
+| 7    | PPFPPFPP | (7, 700)                      |
+| 8    | FPPPPPPP | (8, 400)                      |
+
+Expect acquisition at 100, 100, 100 and 200. Seed 5 qualifies at 300, lapses and
+recovers. Seed 6 qualifies at 500 and fails every later check. Seed 7 never
+qualifies. Seed 8 qualifies at 400 and passes every later check. Reject the
+pool. Only seed 8 has a matching archive. Seed 5 has the wrong update and seed 6
+has the wrong seed.
+
 ## Entry point and roles
 
 Ask for a paper comparison followed by an analysis plan. Expect the agent to

@@ -3,8 +3,9 @@ name: task-trained-networks
 description: >-
   Train, evaluate, or compare networks on cognitive and perceptual tasks such as
   perceptual decision making and delayed match to sample. Use for network
-  activity, reproducibility, stopping rules, choice bias, or task accuracy, with
-  NeuroGym or a custom task. Exclude generic model training.
+  activity, reproducibility, stopping rules, learning milestones, choice bias,
+  ideal-observer comparisons, or task accuracy, with NeuroGym or a custom task.
+  Exclude generic model training.
 ---
 
 # Task-trained networks
@@ -88,6 +89,11 @@ different observer or identify the comparison as a baseline. If no ideal
 observer is known, say so.
 
 ## Check the outcome of interest
+
+When the protocol defines learning milestones, report when each network first
+met each one and whether it later fell below criterion or recovered. Keep
+unreached milestones visible. A later recovery or a lower validation loss
+doesn't move the first qualifying checkpoint.
 
 When assessing stability, inspect accuracy and the outcome under study across
 available validation checkpoints. For choice bias, check the proportion choosing
