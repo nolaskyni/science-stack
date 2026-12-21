@@ -1,9 +1,11 @@
 ---
 name: science-mode
-description:
-  Use only when the researcher explicitly requests science-mode or Science Stack
-  to coordinate research across stages. A single analysis, paper, or plot can
-  use the relevant skill directly.
+description: >-
+  Coordinate research across stages by choosing a learning profile and a
+  playbook, and handing each step to the matching Science Stack skill while the
+  researcher keeps the scientific decisions. Use only when the researcher
+  explicitly requests science-mode or Science Stack. A single analysis, paper,
+  or plot can use the relevant skill directly.
 ---
 
 # Science mode

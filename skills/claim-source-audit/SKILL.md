@@ -11,10 +11,11 @@ description: >-
 
 ## Identify the claims
 
-Keep a location for each claim in the draft. Split compound statements into
-independently checkable parts. Preserve qualifiers such as population, dose,
-units, direction, timing, and causal language. Identify which references the
-sentence attributes each part to. Flag ambiguous attribution.
+Keep a location for each claim in the draft, note, or learning path. Split
+compound statements into independently checkable parts. Preserve qualifiers such
+as population, dose, units, direction, timing, and causal language. Identify
+which references the sentence attributes each part to. Flag ambiguous
+attribution.
 
 ## Inspect the evidence
 
